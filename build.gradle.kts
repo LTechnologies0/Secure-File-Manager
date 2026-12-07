@@ -6,7 +6,7 @@ plugins {
     alias(libs.plugins.aboutlibraries) apply false
     alias(libs.plugins.browserstack) apply false
     alias(libs.plugins.gradle.versions) apply false
-    id("org.jetbrains.dokka") version "2.2.0"
+    id("org.jetbrains.dokka") version "2.3.0"
 }
 
 subprojects {
