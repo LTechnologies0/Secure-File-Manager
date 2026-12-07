@@ -17,6 +17,7 @@ open class Config(val context: Context) {
 
     companion object {
         @Volatile
+        @Suppress("StaticFieldLeak")
         private var INSTANCE: Config? = null
 
         /** Process-memory unlock flag — must not survive process death. */

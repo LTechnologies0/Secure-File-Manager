@@ -18,12 +18,12 @@ import java.util.*
 import java.util.regex.Pattern
 
 
-fun String.getFilenameFromPath() = run {
+fun String.getFilenameFromPath(): String {
     val idx = lastIndexOf("/")
     return if (idx >= 0) substring(idx + 1) else this
 }
 
-fun String.getFilenameExtension() = run {
+fun String.getFilenameExtension(): String {
     val idx = lastIndexOf(".")
     return if (idx >= 0) substring(idx + 1) else ""
 }
@@ -79,7 +79,7 @@ fun String.getGenericMimeType(): String {
     return "$type/*"
 }
 
-fun String.getParentPath() = run {
+fun String.getParentPath(): String {
     val fileName = getFilenameFromPath()
     return if (fileName.isEmpty() || endsWith("/")) "" else removeSuffix("/$fileName")
 }
