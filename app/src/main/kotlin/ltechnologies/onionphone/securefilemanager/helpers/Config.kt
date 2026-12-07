@@ -25,7 +25,8 @@ open class Config(val context: Context) {
 
         fun getInstance(context: Context): Config {
             if (INSTANCE == null) {
-                INSTANCE = Config(context)
+                // Use application context to avoid static field leak holding an Activity reference.
+                INSTANCE = Config(context.applicationContext)
             }
             return INSTANCE!!
         }
@@ -41,7 +42,7 @@ open class Config(val context: Context) {
 
     var isAppTutorialShowed: Boolean
         get() = prefs.getBoolean(IS_APP_TUTORIAL_SHOWED, false)
-        set(isAppTutorialDone) = prefs.edit().putBoolean(IS_APP_TUTORIAL_SHOWED, isAppTutorialDone)
+        set(isAppTutorialShowed) = prefs.edit().putBoolean(IS_APP_TUTORIAL_SHOWED, isAppTutorialShowed)
             .apply()
 
     var isHideTutorialShowed: Boolean
@@ -91,8 +92,8 @@ open class Config(val context: Context) {
 
     var keepAfterEncryptionOperation: Boolean
         get() = prefs.getBoolean(SETTINGS_KEEP_AFTER_ENCRYPTION_OPERATION, false)
-        set(deleteAfterEncryptionOperation) = prefs.edit()
-            .putBoolean(SETTINGS_KEEP_AFTER_ENCRYPTION_OPERATION, deleteAfterEncryptionOperation)
+        set(keepAfterEncryptionOperation) = prefs.edit()
+            .putBoolean(SETTINGS_KEEP_AFTER_ENCRYPTION_OPERATION, keepAfterEncryptionOperation)
             .apply()
 
     var requireAuthForFileCrypto: Boolean

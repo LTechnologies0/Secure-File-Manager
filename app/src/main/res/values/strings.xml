@@ -10,15 +10,15 @@
     <string name="value_copied_to_clipboard">Value copied to clipboard</string>
     <string name="download">Download</string>
     <string name="folder_empty">Folder is empty</string>
-    <string name="items_empty_subtitle">Create a folder or file to get started.</string>
-    <string name="gpg_badge">.gpg</string>
+    <string name="items_empty_subtitle" translatable="false">Create a folder or file to get started.</string>
+    <string name="gpg_badge" translatable="false">.gpg</string>
     <string name="description">Open source file manager for keeping your files in safe</string>
     <string name="clear">Clear</string>
-    <string name="cd_file_type_icon">File type icon</string>
+    <string name="cd_file_type_icon" translatable="false">File type icon</string>
 
     <!-- Favorites -->
-    <string name="nav_files">Files</string>
-    <string name="nav_more">More</string>
+    <string name="nav_files" translatable="false">Files</string>
+    <string name="nav_more" translatable="false">More</string>
     <string name="favorites">Favorites</string>
     <string name="add_favorites">Add favorites</string>
     <string name="add_to_favorites">Add to favorites</string>
@@ -161,17 +161,17 @@
     <string name="unhide">Unhide</string>
     <string name="encrypt">Encrypt with PGP Shield</string>
     <string name="decrypt">Decrypt with PGP Shield</string>
-    <string name="pgpshield_missing">PGP Shield not installed</string>
-    <string name="openkeychain_required_banner">Install PGP Shield to encrypt</string>
-    <string name="m3_action_encrypt">Encrypt</string>
-    <string name="m3_action_decrypt">Decrypt</string>
-    <string name="m3_label_keys">My keys</string>
-    <string name="m3_label_fingerprint">Fingerprint</string>
-    <string name="m3_banner_install">Install</string>
-    <string name="openkeychain_status_title">PGP Shield</string>
-    <string name="openkeychain_status_installed">Installed</string>
-    <string name="openkeychain_status_not_installed">Not installed</string>
-    <string name="openkeychain_manage_keys">Manage keys in PGP Shield</string>
+    <string name="pgpshield_missing" translatable="false">PGP Shield not installed</string>
+    <string name="openkeychain_required_banner" translatable="false">Install PGP Shield to encrypt</string>
+    <string name="m3_action_encrypt" translatable="false">Encrypt</string>
+    <string name="m3_action_decrypt" translatable="false">Decrypt</string>
+    <string name="m3_label_keys" translatable="false">My keys</string>
+    <string name="m3_label_fingerprint" translatable="false">Fingerprint</string>
+    <string name="m3_banner_install" translatable="false">Install</string>
+    <string name="openkeychain_status_title" translatable="false">PGP Shield</string>
+    <string name="openkeychain_status_installed" translatable="false">Installed</string>
+    <string name="openkeychain_status_not_installed" translatable="false">Not installed</string>
+    <string name="openkeychain_manage_keys" translatable="false">Manage keys in PGP Shield</string>
     <string name="maximum_share_reached">You cannot share this much content at once</string>
     <string name="create_shortcut">Create shortcut</string>
 
@@ -191,111 +191,111 @@
     <string name="proceed_with_deletion">Are you sure you want to proceed with the deletion?</string>
     <string name="deletion_confirmation">Are you sure you want to delete %s?</string>
     <string name="share_hidden_file_confirmation">Are you sure you want to share %s from hidden storage?</string>
-    <string name="open_hidden_file_confirmation">Open or export %s from hidden storage? Plaintext may leave the vault.</string>
-    <string name="share_encrypted_file_confirmation">Share this OpenPGP file as-is? Recipients need the matching private key to open it.</string>
-    <string name="export_encrypted_file_confirmation">Export the encrypted .gpg file as-is?</string>
-    <string name="dual_pane_needs_wide_screen">Dual pane needs a wider screen (tablet / landscape).</string>
-    <string name="sd_card_limited_actions">Some actions are unavailable on SD card without full write access.</string>
-    <string name="remote_create_file_unsupported">Creating empty files on remote storage is not supported — create a folder instead.</string>
-    <string name="remote_properties_type">Remote storage</string>
-    <string name="legacy_migration_decrypt_unavailable">Legacy .aes Keystore decryption is no longer available in this build. You can delete leftover .aes files below.</string>
-    <string name="export_to">Export to…</string>
-    <string name="remote_storage">Remote</string>
-    <string name="remote_connect">Connect remote storage</string>
-    <string name="remote_connect_summary">SFTP, FTP/FTPS, or WebDAV — credentials stored encrypted on device</string>
-    <string name="remote_host">Host</string>
-    <string name="remote_port_optional">Port (optional)</string>
-    <string name="remote_username">Username</string>
-    <string name="remote_password">Password</string>
-    <string name="remote_missing_fields">Name, host and username required</string>
-    <string name="remote_connect_failed">Remote connection failed</string>
-    <string name="remote_saved_servers">Saved remote servers</string>
-    <string name="remote_no_saved_servers">No saved servers — connect a new one</string>
-    <string name="remote_connect_new">Connect new server…</string>
-    <string name="remote_host_key_title">Verify server host key</string>
-    <string name="remote_host_key_prompt">This server is not yet trusted.\n\nSHA-256 fingerprint:\n%s\n\nAccept only if you trust this server.</string>
-    <string name="remote_host_key_accept">Trust and connect</string>
-    <string name="remote_display_name">Connection name</string>
-    <string name="remote_server_selected">Remote server selected</string>
-    <string name="remote_delete_server">Delete server…</string>
-    <string name="remote_server_deleted">Remote server deleted</string>
-    <string name="no_camera_app">No camera app available</string>
-    <string name="remote_ftps">Use FTPS (TLS)</string>
-    <string name="remote_ftps_implicit">Implicit FTPS (port 990)</string>
-    <string name="remote_pick_ssh_key">Pick SSH private key…</string>
-    <string name="remote_ssh_key_selected">SSH key selected</string>
-    <string name="view_as_grid">Grid view</string>
-    <string name="view_as_list">List view</string>
-    <string name="trash_restore_title">Restore from trash</string>
-    <string name="trash_restore_summary">Restore files deleted within the last 30 days</string>
-    <string name="trash_empty">Trash is empty</string>
-    <string name="trash_restored">File restored</string>
-    <string name="trash_title">Trash</string>
-    <string name="trash_summary">Browse and restore deleted files</string>
-    <string name="trash_restore">Restore</string>
-    <string name="trash_empty_all">Empty trash</string>
-    <string name="trash_empty_confirm">Permanently delete all items in trash?</string>
-    <string name="trash_delete_confirm">Permanently delete %1$s?</string>
-    <string name="trash_delete_permanent">Delete permanently</string>
-    <string name="legacy_migration_title">Migrate legacy .aes files</string>
-    <string name="legacy_migration_summary_short">List and delete leftover Keystore .aes files</string>
-    <string name="legacy_migration_summary">%1$d legacy .aes file(s) found</string>
-    <string name="legacy_migration_decrypt_all">Decrypt all</string>
-    <string name="legacy_migration_encrypt_okc">Encrypt with PGP Shield</string>
-    <string name="legacy_migration_delete_remaining">Delete remaining .aes files</string>
-    <string name="legacy_migration_empty">No legacy .aes files found</string>
-    <string name="legacy_migration_decrypt_done">Decryption complete</string>
-    <string name="legacy_migration_decrypt_failed">Decryption failed</string>
-    <string name="legacy_migration_decrypt_partial">Some files could not be decrypted</string>
-    <string name="legacy_migration_reencrypt_prompt">Files decrypted. Encrypt them with PGP Shield now?</string>
-    <string name="legacy_migration_nothing_to_encrypt">No decrypted files to encrypt</string>
-    <string name="legacy_migration_delete_confirm">Delete all remaining .aes files?</string>
-    <string name="legacy_aes_use_migration">Legacy .aes files must be migrated in Settings → Encryption</string>
-    <string name="already_encrypted_pgp">File is already OpenPGP encrypted</string>
-    <string name="pgp_select_files_or_one_folder">Select files only, or a single folder</string>
-    <string name="pgp_no_openpgp_files">No OpenPGP (.gpg/.pgp/.asc) files in selection</string>
-    <string name="encryption_settings_title">Encryption</string>
-    <string name="encryption_settings_summary">PGP Shield and leftover .aes cleanup</string>
-    <string name="open_files_internally_title">Open files in app</string>
-    <string name="open_files_internally_summary">Use built-in viewers for text, images, and media</string>
-    <string name="cut">Cut</string>
-    <string name="paste">Paste</string>
-    <string name="clipboard_cut">Cut to clipboard</string>
-    <string name="clipboard_copied">Copied to clipboard</string>
-    <string name="show_dotfiles">Show hidden files</string>
-    <string name="hide_dotfiles">Hide dotfiles</string>
-    <string name="show_hidden_files">Show hidden files</string>
-    <string name="hide_hidden_files">Hide hidden files</string>
-    <string name="recent_files_title">Recent files</string>
-    <string name="recent_files_empty">No recent files</string>
-    <string name="dual_pane_on">Dual pane</string>
-    <string name="dual_pane_off">Single pane</string>
-    <string name="storage_analyzer_title">Storage analyzer</string>
-    <string name="storage_analyzer_total">Total scanned: %1$s</string>
-    <string name="storage_analyzer_extensions">Top extensions</string>
-    <string name="storage_analyzer_folders">Top folders</string>
-    <string name="free_space_title">Free up space</string>
-    <string name="free_space_summary">Reclaimable: %1$s · %2$d categories</string>
-    <string name="free_space_empty">Nothing to clean — no duplicates, temp files, or cache found</string>
-    <string name="free_space_clean">Clean selected</string>
-    <string name="free_space_clean_confirm">Move selected items to trash?</string>
-    <string name="free_space_select_items">Select items to clean first</string>
-    <string name="free_space_category_duplicates">Duplicates</string>
-    <string name="free_space_category_temp">Temporary files</string>
-    <string name="free_space_category_cache">Cache files</string>
-    <string name="free_space_category_empty">Empty files</string>
-    <string name="free_space_group_title">%1$s · %2$d items · %3$s</string>
-    <string name="text_viewer_title">Text viewer</string>
-    <string name="text_viewer_too_large">File is too large to preview (max 2 MB)</string>
-    <string name="image_viewer_title">Image viewer</string>
-    <string name="media_viewer_title">Media viewer</string>
-    <string name="documents_provider_title">Expose hidden storage via SAF</string>
-    <string name="documents_provider_summary_on">Other apps can browse hidden files via SAF; content is decrypted on open while this app is unlocked</string>
-    <string name="documents_provider_summary_off">Hidden storage is not exposed to other apps</string>
-    <string name="require_auth_for_crypto_title">Require unlock before encrypting</string>
-    <string name="require_auth_for_crypto_summary">Ask for app password or biometrics before starting a new PGP encryption</string>
-    <string name="rsync_title">Rsync sync</string>
-    <string name="rsync_not_bundled">Not bundled (GPLv3 / size gate). Use SFTP for now.</string>
+    <string name="open_hidden_file_confirmation" translatable="false">Open or export %s from hidden storage? Plaintext may leave the vault.</string>
+    <string name="share_encrypted_file_confirmation" translatable="false">Share this OpenPGP file as-is? Recipients need the matching private key to open it.</string>
+    <string name="export_encrypted_file_confirmation" translatable="false">Export the encrypted .gpg file as-is?</string>
+    <string name="dual_pane_needs_wide_screen" translatable="false">Dual pane needs a wider screen (tablet / landscape).</string>
+    <string name="sd_card_limited_actions" translatable="false">Some actions are unavailable on SD card without full write access.</string>
+    <string name="remote_create_file_unsupported" translatable="false">Creating empty files on remote storage is not supported — create a folder instead.</string>
+    <string name="remote_properties_type" translatable="false">Remote storage</string>
+    <string name="legacy_migration_decrypt_unavailable" translatable="false">Legacy .aes Keystore decryption is no longer available in this build. You can delete leftover .aes files below.</string>
+    <string name="export_to" translatable="false">Export to…</string>
+    <string name="remote_storage" translatable="false">Remote</string>
+    <string name="remote_connect" translatable="false">Connect remote storage</string>
+    <string name="remote_connect_summary" translatable="false">SFTP, FTP/FTPS, or WebDAV — credentials stored encrypted on device</string>
+    <string name="remote_host" translatable="false">Host</string>
+    <string name="remote_port_optional" translatable="false">Port (optional)</string>
+    <string name="remote_username" translatable="false">Username</string>
+    <string name="remote_password" translatable="false">Password</string>
+    <string name="remote_missing_fields" translatable="false">Name, host and username required</string>
+    <string name="remote_connect_failed" translatable="false">Remote connection failed</string>
+    <string name="remote_saved_servers" translatable="false">Saved remote servers</string>
+    <string name="remote_no_saved_servers" translatable="false">No saved servers — connect a new one</string>
+    <string name="remote_connect_new" translatable="false">Connect new server…</string>
+    <string name="remote_host_key_title" translatable="false">Verify server host key</string>
+    <string name="remote_host_key_prompt" translatable="false">This server is not yet trusted.\n\nSHA-256 fingerprint:\n%s\n\nAccept only if you trust this server.</string>
+    <string name="remote_host_key_accept" translatable="false">Trust and connect</string>
+    <string name="remote_display_name" translatable="false">Connection name</string>
+    <string name="remote_server_selected" translatable="false">Remote server selected</string>
+    <string name="remote_delete_server" translatable="false">Delete server…</string>
+    <string name="remote_server_deleted" translatable="false">Remote server deleted</string>
+    <string name="no_camera_app" translatable="false">No camera app available</string>
+    <string name="remote_ftps" translatable="false">Use FTPS (TLS)</string>
+    <string name="remote_ftps_implicit" translatable="false">Implicit FTPS (port 990)</string>
+    <string name="remote_pick_ssh_key" translatable="false">Pick SSH private key…</string>
+    <string name="remote_ssh_key_selected" translatable="false">SSH key selected</string>
+    <string name="view_as_grid" translatable="false">Grid view</string>
+    <string name="view_as_list" translatable="false">List view</string>
+    <string name="trash_restore_title" translatable="false">Restore from trash</string>
+    <string name="trash_restore_summary" translatable="false">Restore files deleted within the last 30 days</string>
+    <string name="trash_empty" translatable="false">Trash is empty</string>
+    <string name="trash_restored" translatable="false">File restored</string>
+    <string name="trash_title" translatable="false">Trash</string>
+    <string name="trash_summary" translatable="false">Browse and restore deleted files</string>
+    <string name="trash_restore" translatable="false">Restore</string>
+    <string name="trash_empty_all" translatable="false">Empty trash</string>
+    <string name="trash_empty_confirm" translatable="false">Permanently delete all items in trash?</string>
+    <string name="trash_delete_confirm" translatable="false">Permanently delete %1$s?</string>
+    <string name="trash_delete_permanent" translatable="false">Delete permanently</string>
+    <string name="legacy_migration_title" translatable="false">Migrate legacy .aes files</string>
+    <string name="legacy_migration_summary_short" translatable="false">List and delete leftover Keystore .aes files</string>
+    <string name="legacy_migration_summary" translatable="false">%1$d legacy .aes file(s) found</string>
+    <string name="legacy_migration_decrypt_all" translatable="false">Decrypt all</string>
+    <string name="legacy_migration_encrypt_okc" translatable="false">Encrypt with PGP Shield</string>
+    <string name="legacy_migration_delete_remaining" translatable="false">Delete remaining .aes files</string>
+    <string name="legacy_migration_empty" translatable="false">No legacy .aes files found</string>
+    <string name="legacy_migration_decrypt_done" translatable="false">Decryption complete</string>
+    <string name="legacy_migration_decrypt_failed" translatable="false">Decryption failed</string>
+    <string name="legacy_migration_decrypt_partial" translatable="false">Some files could not be decrypted</string>
+    <string name="legacy_migration_reencrypt_prompt" translatable="false">Files decrypted. Encrypt them with PGP Shield now?</string>
+    <string name="legacy_migration_nothing_to_encrypt" translatable="false">No decrypted files to encrypt</string>
+    <string name="legacy_migration_delete_confirm" translatable="false">Delete all remaining .aes files?</string>
+    <string name="legacy_aes_use_migration" translatable="false">Legacy .aes files must be migrated in Settings → Encryption</string>
+    <string name="already_encrypted_pgp" translatable="false">File is already OpenPGP encrypted</string>
+    <string name="pgp_select_files_or_one_folder" translatable="false">Select files only, or a single folder</string>
+    <string name="pgp_no_openpgp_files" translatable="false">No OpenPGP (.gpg/.pgp/.asc) files in selection</string>
+    <string name="encryption_settings_title" translatable="false">Encryption</string>
+    <string name="encryption_settings_summary" translatable="false">PGP Shield and leftover .aes cleanup</string>
+    <string name="open_files_internally_title" translatable="false">Open files in app</string>
+    <string name="open_files_internally_summary" translatable="false">Use built-in viewers for text, images, and media</string>
+    <string name="cut" translatable="false">Cut</string>
+    <string name="paste" translatable="false">Paste</string>
+    <string name="clipboard_cut" translatable="false">Cut to clipboard</string>
+    <string name="clipboard_copied" translatable="false">Copied to clipboard</string>
+    <string name="show_dotfiles" translatable="false">Show hidden files</string>
+    <string name="hide_dotfiles" translatable="false">Hide dotfiles</string>
+    <string name="show_hidden_files" translatable="false">Show hidden files</string>
+    <string name="hide_hidden_files" translatable="false">Hide hidden files</string>
+    <string name="recent_files_title" translatable="false">Recent files</string>
+    <string name="recent_files_empty" translatable="false">No recent files</string>
+    <string name="dual_pane_on" translatable="false">Dual pane</string>
+    <string name="dual_pane_off" translatable="false">Single pane</string>
+    <string name="storage_analyzer_title" translatable="false">Storage analyzer</string>
+    <string name="storage_analyzer_total" translatable="false">Total scanned: %1$s</string>
+    <string name="storage_analyzer_extensions" translatable="false">Top extensions</string>
+    <string name="storage_analyzer_folders" translatable="false">Top folders</string>
+    <string name="free_space_title" translatable="false">Free up space</string>
+    <string name="free_space_summary" translatable="false">Reclaimable: %1$s · %2$d categories</string>
+    <string name="free_space_empty" translatable="false">Nothing to clean — no duplicates, temp files, or cache found</string>
+    <string name="free_space_clean" translatable="false">Clean selected</string>
+    <string name="free_space_clean_confirm" translatable="false">Move selected items to trash?</string>
+    <string name="free_space_select_items" translatable="false">Select items to clean first</string>
+    <string name="free_space_category_duplicates" translatable="false">Duplicates</string>
+    <string name="free_space_category_temp" translatable="false">Temporary files</string>
+    <string name="free_space_category_cache" translatable="false">Cache files</string>
+    <string name="free_space_category_empty" translatable="false">Empty files</string>
+    <string name="free_space_group_title" translatable="false">%1$s · %2$d items · %3$s</string>
+    <string name="text_viewer_title" translatable="false">Text viewer</string>
+    <string name="text_viewer_too_large" translatable="false">File is too large to preview (max 2 MB)</string>
+    <string name="image_viewer_title" translatable="false">Image viewer</string>
+    <string name="media_viewer_title" translatable="false">Media viewer</string>
+    <string name="documents_provider_title" translatable="false">Expose hidden storage via SAF</string>
+    <string name="documents_provider_summary_on" translatable="false">Other apps can browse hidden files via SAF; content is decrypted on open while this app is unlocked</string>
+    <string name="documents_provider_summary_off" translatable="false">Hidden storage is not exposed to other apps</string>
+    <string name="require_auth_for_crypto_title" translatable="false">Require unlock before encrypting</string>
+    <string name="require_auth_for_crypto_summary" translatable="false">Ask for app password or biometrics before starting a new PGP encryption</string>
+    <string name="rsync_title" translatable="false">Rsync sync</string>
+    <string name="rsync_not_bundled" translatable="false">Not bundled (GPLv3 / size gate). Use SFTP for now.</string>
     <string name="yes">Yes</string>
     <string name="no">No</string>
 
@@ -303,7 +303,7 @@
     <string name="authenticate">Authenticate</string>
     <string name="app_unlocked_notification">App is unlocked. Tap to lock app.</string>
     <string name="prompt_info_title">App is locked</string>
-    <string name="prompt_info_subtitle">Confirm with fingerprint, face, or device PIN</string>
+    <string name="prompt_info_subtitle" translatable="false">Confirm with fingerprint, face, or device PIN</string>
     <string name="prompt_info_use_app_password">Use app password</string>
     <string name="password_setup_title">Setup app password</string>
     <string name="password_remove">Remove</string>
@@ -359,12 +359,12 @@
     <string name="set_app_password_summary_off">Password is not set</string>
     <string name="app_open_biometric_settings_summary">No screen lock is set — tap to open Android Settings</string>
     <string name="app_lock_info_summary">Device lock (fingerprint, face, or PIN) is convenient, especially in a private profile. An app password is still stronger. You can use either or both.</string>
-    <string name="background_relock_title">Relock after background</string>
-    <string name="background_relock_immediate">Immediately</string>
-    <string name="background_relock_30s">30 seconds</string>
-    <string name="background_relock_1m">1 minute</string>
-    <string name="background_relock_5m">5 minutes</string>
-    <string name="background_relock_10m">10 minutes</string>
+    <string name="background_relock_title" translatable="false">Relock after background</string>
+    <string name="background_relock_immediate" translatable="false">Immediately</string>
+    <string name="background_relock_30s" translatable="false">30 seconds</string>
+    <string name="background_relock_1m" translatable="false">1 minute</string>
+    <string name="background_relock_5m" translatable="false">5 minutes</string>
+    <string name="background_relock_10m" translatable="false">10 minutes</string>
 
     <!-- Setting sections -->
     <string name="security">Security</string>
@@ -393,8 +393,8 @@
     <string name="compress">Create zip</string>
     <string name="decompress">Extract</string>
     <string name="compress_as">Create zip</string>
-    <string name="compress_encrypt_pgp">Encrypt with PGP Shield</string>
-    <string name="compress_encrypt_pgp_hint">PGP Shield will pack and encrypt the selection as a .gpg archive (compression included).</string>
+    <string name="compress_encrypt_pgp" translatable="false">Encrypt with PGP Shield</string>
+    <string name="compress_encrypt_pgp_hint" translatable="false">PGP Shield will pack and encrypt the selection as a .gpg archive (compression included).</string>
     <string name="compressing">Creating zip…</string>
     <string name="starting">Starting…</string>
     <string name="decompressing">Extracting…</string>
@@ -436,7 +436,7 @@
     <string name="intro_permission_summary2">If you clicked "deny &amp; don't ask again", you can only allow the storage permission from the app system settings.</string>
     <string name="intro_permission_permission_enabled">Storage permission is enabled!</string>
     <string name="intro_permission_button_permission_text">Allow storage permission</string>
-    <string name="intro_permission_button_all_files_text">Allow access to all files</string>
+    <string name="intro_permission_button_all_files_text" translatable="false">Allow access to all files</string>
     <string name="intro_permission_button_settings_text">Open app system settings</string>
     <string name="intro_permission_illegally_request_next_page">Please allow the storage permission to continue</string>
 
@@ -454,9 +454,9 @@
     <string name="intro_encrypting_warning">WARNING: Encrypted files can only be opened with the correct PGP Shield keys. Back up your keyring!</string>
 
     <string name="intro_lock_title">Lock app setup</string>
-    <string name="intro_lock_summary">Protect the app with a password or biometric unlock so only you can open your files.</string>
+    <string name="intro_lock_summary" translatable="false">Protect the app with a password or biometric unlock so only you can open your files.</string>
     <string name="intro_lock_warning">Enabling lock app access is highly recommended to keep your secrets safe.</string>
-    <string name="intro_configure">Configure</string>
+    <string name="intro_configure" translatable="false">Configure</string>
 
     <string name="intro_other_title">Other features</string>
     <string name="intro_other_feature_encrypted_zip"><![CDATA[Create zip archives, or optionally encrypt them with <b>PGP Shield</b> as a .gpg archive.]]></string>

@@ -18,9 +18,15 @@ import java.util.*
 import java.util.regex.Pattern
 
 
-fun String.getFilenameFromPath() = substring(lastIndexOf("/") + 1)
+fun String.getFilenameFromPath() = run {
+    val idx = lastIndexOf("/")
+    return if (idx >= 0) substring(idx + 1) else this
+}
 
-fun String.getFilenameExtension() = substring(lastIndexOf(".") + 1)
+fun String.getFilenameExtension() = run {
+    val idx = lastIndexOf(".")
+    return if (idx >= 0) substring(idx + 1) else ""
+}
 
 fun String.getBasePath(context: Context): String {
     return when {
@@ -73,7 +79,10 @@ fun String.getGenericMimeType(): String {
     return "$type/*"
 }
 
-fun String.getParentPath() = removeSuffix("/${getFilenameFromPath()}")
+fun String.getParentPath() = run {
+    val fileName = getFilenameFromPath()
+    return if (fileName.isEmpty() || endsWith("/")) "" else removeSuffix("/$fileName")
+}
 
 fun String.highlightTextPart(textToHighlight: String, color: Int, highlightAll: Boolean = false, ignoreCharsBetweenDigits: Boolean = false): SpannableString {
     val spannableString = SpannableString(this)
