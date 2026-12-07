@@ -28,8 +28,8 @@ android {
         applicationId = "ltechnologies.onionphone.securefilemanager"
         minSdk = libs.versions.minSdk.get().toInt()
         targetSdk = libs.versions.targetSdk.get().toInt()
-        versionCode = 19
-        versionName = "1.0.6"
+        versionCode = 20
+        versionName = "1.0.7"
     }
 
     base {
