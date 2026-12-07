@@ -66,7 +66,7 @@ jobs:
         uses: github/codeql-action/init@v4.38.2
         with:
           languages: java-kotlin
-          build-mode: manual
+          build-mode: none
 
       - name: Build for CodeQL
         run: |
